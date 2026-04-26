@@ -1,0 +1,16 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/copernicus_cache.json
+*.egg-info/
+.env
+
+# Node
+sewercast/node_modules/
+sewercast/dist/
+sewercast/.vite/
+
+# OS
+.DS_Store
+Thumbs.db

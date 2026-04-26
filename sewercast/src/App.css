@@ -1,0 +1,292 @@
+/* ── Layout ───────────────────────────────────────────────── */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+  background: #0f1117;
+  color: #e2e8f0;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+}
+
+/* ── Top Bar ─────────────────────────────────────────────── */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  height: 56px;
+  background: #161b27;
+  border-bottom: 1px solid #2a3140;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #60a5fa;
+  letter-spacing: -0.3px;
+}
+
+.brand-icon {
+  width: 26px;
+  height: 26px;
+  color: #60a5fa;
+}
+
+.brand-tagline {
+  font-size: 12px;
+  color: #64748b;
+  margin-left: 4px;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.last-updated {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.status-ok  { background: #22c55e; box-shadow: 0 0 6px #22c55e88; }
+.status-error { background: #ef4444; box-shadow: 0 0 6px #ef444488; }
+
+/* ── Main Layout ─────────────────────────────────────────── */
+.main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+.sidebar {
+  width: 320px;
+  flex-shrink: 0;
+  background: #161b27;
+  border-right: 1px solid #2a3140;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.sidebar-section {
+  padding: 16px 18px;
+  border-bottom: 1px solid #2a3140;
+}
+
+.sidebar-section h2 {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
+.sidebar-city {
+  font-size: 22px;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin: 0 0 12px;
+}
+
+/* ── Stat Cards ──────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.stat-card {
+  background: #1e2535;
+  border: 1px solid #2a3140;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stats-grid .stat-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.stat-label {
+  font-size: 10px;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #60a5fa;
+}
+
+.stat-unit {
+  font-size: 13px;
+  font-weight: 400;
+  color: #94a3b8;
+}
+
+/* ── Outfall Rows ────────────────────────────────────────── */
+.outfall-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #1e2535;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.outfall-row:last-child {
+  border-bottom: none;
+}
+
+.outfall-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.outfall-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.outfall-type {
+  font-size: 11px;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.outfall-risk {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.risk-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: #2a3140;
+  border-radius: 3px;
+  overflow: hidden;
+  display: block;
+}
+
+.risk-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.risk-badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+}
+
+/* ── Legend ──────────────────────────────────────────────── */
+.legend-items {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+/* ── Data Sources ────────────────────────────────────────── */
+.sources-list {
+  margin: 0;
+  padding: 0 0 0 16px;
+  font-size: 12px;
+  color: #64748b;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ── Map ─────────────────────────────────────────────────── */
+.map-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ── Popup ───────────────────────────────────────────────── */
+.popup-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-family: system-ui, sans-serif;
+  min-width: 180px;
+}
+
+.popup-content strong {
+  font-size: 13px;
+  color: #0f172a;
+}
+
+.popup-type {
+  font-size: 11px;
+  color: #64748b;
+  text-transform: capitalize;
+}
+
+.popup-risk {
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.popup-coords {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+/* ── Misc ────────────────────────────────────────────────── */
+.muted { color: #64748b; font-size: 13px; }
+
+.error-msg {
+  font-size: 12px;
+  color: #f87171;
+  background: #450a0a33;
+  border: 1px solid #7f1d1d55;
+  border-radius: 6px;
+  padding: 8px 10px;
+  line-height: 1.5;
+}
+
+/* ── Leaflet dark tile override ──────────────────────────── */
+.leaflet-container {
+  background: #1e2535;
+}
